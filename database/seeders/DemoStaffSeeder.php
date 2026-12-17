@@ -41,7 +41,7 @@ class DemoStaffSeeder extends Seeder
             ['name' => 'Riyadh Service Center', 'name_ar' => 'مركز الرياض'],
         );
 
-        StaffUser::query()->firstOrCreate(
+        StaffUser::query()->updateOrCreate(
             ['email' => 'owner@example.test'],
             [
                 'name' => 'Owner',
@@ -51,7 +51,7 @@ class DemoStaffSeeder extends Seeder
             ],
         )->assignRole('owner');
 
-        StaffUser::query()->firstOrCreate(
+        StaffUser::query()->updateOrCreate(
             ['email' => 'cashier@example.test'],
             [
                 'name' => 'Cashier',
