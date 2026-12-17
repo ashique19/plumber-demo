@@ -10,6 +10,7 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             OwnerAdminSeeder::class,
+            DemoStaffSeeder::class,
             PlumberCatalogSeeder::class,
             CatalogUnitsSizesSeeder::class,
         ]);
